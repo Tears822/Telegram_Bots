@@ -1,0 +1,49 @@
+{
+  "name": "Grandpashabet Bot",
+  "description": "Introduction bot for Grandpashabet",
+  "consultants": {
+    "names": ["Mine", "Cansu"],
+    "role": "Grandpashabet oyuncularıyla birebir ilgilenen resmî danışman ekibindeyiz"
+  },
+  "welcome": {
+    "greeting": "⚜️ Merhaba {username}! ⚜️",
+    "introduction": "Bizim adımız {consultants}. Grandpashabet oyuncularıyla birebir ilgilenen resmî danışman ekibindeyiz. Seninle tanıştığımıza memnun olduk. ❤️\n\nGrandpashabet oyuncularıyla birebir ilgilenen resmî danışman ekibindeyiz.",
+    "partnershipInfo": {
+      "title": "🔥 Kısa bir bilgilendirme yapalım:",
+      "description": "Grandpashabet, bazı kullanıcıları için ElitWin ile özel bir ortak sistem açtı.\n\nBu sistemde amaç net:",
+      "benefits": [
+        "– Daha yüksek limitler",
+        "– Daha hızlı işlemler",
+        "– Aynı güven, daha esnek şartlar"
+      ]
+    },
+    "offer": {
+      "title": "🎁 Ortaklığa özel tanımlanan paket:",
+      "bonus": "💰 100.000 TL'ye kadar bonus",
+      "freeSpins": "🎰 + 250 Freespin Hediye!"
+    },
+    "loginLink": {
+      "label": "🔗 Grandpashabet & ElitWin ortak giriş adresi:",
+      "url": "https://turk.pw/grandpashabet"
+    },
+    "supportMessage": "Eğer herhangi bir sorunuz olursa, bana buradan yazabilirsin ve ben sana hemen cevap vereceğim 👇"
+  },
+  "media": {
+    "image": "assets/images/Grandpashabet.png"
+  },
+  "buttons": [
+    {
+      "text": "💰🤑 ELİTWİN RESMİ 🤑💰",
+      "url": "https://turk.pw/grandpashabet"
+    },
+    {
+      "text": "🎁 BONUS AL 🎁",
+      "url": "https://turk.pw/grandpashabet"
+    },
+    {
+      "text": "🎰 CASINO KANAL 🎰",
+      "url": "https://t.me/elitwin"
+    }
+  ]
+}
+

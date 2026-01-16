@@ -1,0 +1,125 @@
+{
+  "bots": [
+    {
+      "id": "bot1",
+      "token": "8313191023:AAHqB3HijR-nAisY3akyImmGYBH0QnKlyZI",
+      "configPath": "configs/bot1.json",
+      "webhookPath": "/webhook/bot1"
+    },
+    {
+      "id": "bot2",
+      "token": "8538699764:AAGjNyIO_DAkJDMpAWv1zY32wCC5SRezlc4",
+      "configPath": "configs/bot2.json",
+      "webhookPath": "/webhook/bot2"
+    },
+    {
+      "id": "bot3",
+      "token": "8590090169:AAHfz4b4u2aHsYXzVUppYwYBvA0gDZZoGDY",
+      "configPath": "configs/bot3.json",
+      "webhookPath": "/webhook/bot3"
+    },
+    {
+      "id": "bot4",
+      "token": "8409353625:AAFjQm9DCCVqzKI47n0xMc6gfVPwPFSTY2o",
+      "configPath": "configs/bot4.json",
+      "webhookPath": "/webhook/bot4"
+    },
+    {
+      "id": "bot5",
+      "token": "8503673623:AAGFt1sQshGwEIHVWIA9t7Gn_JECqqQ5taY",
+      "configPath": "configs/bot5.json",
+      "webhookPath": "/webhook/bot5"
+    },
+    {
+      "id": "bot6",
+      "token": "8213831076:AAFoh5QGivZ28t90q53OqTioPB9_4ZU0Spk",
+      "configPath": "configs/bot6.json",
+      "webhookPath": "/webhook/bot6"
+    },
+    {
+      "id": "bot7",
+      "token": "8415526497:AAFvvQ1Q-xHTy4Y820pygtiA5FZFDePvIbA",
+      "configPath": "configs/bot7.json",
+      "webhookPath": "/webhook/bot7"
+    },
+    {
+      "id": "bot8",
+      "token": "8279624112:AAHb0tqEhP9Ra3fAoE_opYa9-m9llT03hUg",
+      "configPath": "configs/bot8.json",
+      "webhookPath": "/webhook/bot8"
+    },
+    {
+      "id": "bot9",
+      "token": "8397507920:AAGzUPmtVj8E4cNZPdZsD-Gn7w_hGQH9rkc",
+      "configPath": "configs/bot9.json",
+      "webhookPath": "/webhook/bot9"
+    },
+    {
+      "id": "bot10",
+      "token": "8550962466:AAHOMwaKpEPkC2mWeAVWpWLLPDYxGhu3JMg",
+      "configPath": "configs/bot10.json",
+      "webhookPath": "/webhook/bot10"
+    },
+    {
+      "id": "bot11",
+      "token": "8533268489:AAFGK3yN8vFRcg8JOvv3hEW5hOge6EOGyHg",
+      "configPath": "configs/bot11.json",
+      "webhookPath": "/webhook/bot11"
+    },
+    {
+      "id": "bot12",
+      "token": "8378763945:AAF4Abs5ss32Hir6lJpaUJ656ZHRO1lNjT4",
+      "configPath": "configs/bot12.json",
+      "webhookPath": "/webhook/bot12"
+    },
+    {
+      "id": "bot13",
+      "token": "8554568675:AAH1PNNyq-UHe2tKubkYXS_7M6a7VuXi7wo",
+      "configPath": "configs/bot13.json",
+      "webhookPath": "/webhook/bot13"
+    },
+    {
+      "id": "bot14",
+      "token": "8371752128:AAGi0j4ZNVViyVJmbxFWvqQ63O89YG3iCdE",
+      "configPath": "configs/bot14.json",
+      "webhookPath": "/webhook/bot14"
+    },
+    {
+      "id": "bot15",
+      "token": "8548482603:AAEC0uqLodgn9X_XEsv0uCX4BTDWqyOJUMA",
+      "configPath": "configs/bot15.json",
+      "webhookPath": "/webhook/bot15"
+    },
+    {
+      "id": "bot16",
+      "token": "8583149738:AAGbMJyTGESZbpGfWkYfDYUNT6gzkCBWZMk",
+      "configPath": "configs/bot16.json",
+      "webhookPath": "/webhook/bot16"
+    },
+    {
+      "id": "bot17",
+      "token": "8381332321:AAFcnS0rDDpKLIA3wLX4O03fIISjRY9NMa0",
+      "configPath": "configs/bot17.json",
+      "webhookPath": "/webhook/bot17"
+    },
+    {
+      "id": "bot18",
+      "token": "8262662828:AAEcuuTphYZ2mTP78r2nUwTbPH_jFBLk8J8",
+      "configPath": "configs/bot18.json",
+      "webhookPath": "/webhook/bot18"
+    },
+    {
+      "id": "bot19",
+      "token": "8314314216:AAHdJPtA0oaEPEb40WQ5AbjzWxb-pQS_JhQ",
+      "configPath": "configs/bot19.json",
+      "webhookPath": "/webhook/bot19"
+    },
+    {
+      "id": "bot20",
+      "token": "8481447384:AAGLawg5hbclfWkky19985Y8epWDOVvrL-4",
+      "configPath": "configs/bot20.json",
+      "webhookPath": "/webhook/bot20"
+    }
+  ]
+}
+

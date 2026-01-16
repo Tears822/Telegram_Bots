@@ -1,0 +1,49 @@
+{
+  "name": "Pusulabet Bot",
+  "description": "Introduction bot for Pusulabet",
+  "consultants": {
+    "names": ["Mine", "Cansu"],
+    "role": "Pusulabet oyuncularıyla birebir ilgilenen resmî danışman ekibindeyiz"
+  },
+  "welcome": {
+    "greeting": "⚜️ Merhaba {username}! ⚜️",
+    "introduction": "Bizim adımız {consultants}. Pusulabet oyuncularıyla birebir ilgilenen resmî danışman ekibindeyiz. Seninle tanıştığımıza memnun olduk. ❤️\n\nPusulabet oyuncularıyla birebir ilgilenen resmî danışman ekibindeyiz.",
+    "partnershipInfo": {
+      "title": "🔥 Kısa bir bilgilendirme yapalım:",
+      "description": "Pusulabet, bazı kullanıcıları için ElitWin ile özel bir ortak sistem açtı.\n\nBu sistemde amaç net:",
+      "benefits": [
+        "– Daha yüksek limitler",
+        "– Daha hızlı işlemler",
+        "– Aynı güven, daha esnek şartlar"
+      ]
+    },
+    "offer": {
+      "title": "🎁 Ortaklığa özel tanımlanan paket:",
+      "bonus": "💰 100.000 TL'ye kadar bonus",
+      "freeSpins": "🎰 + 250 Freespin Hediye!"
+    },
+    "loginLink": {
+      "label": "🔗 Pusulabet & ElitWin ortak giriş adresi:",
+      "url": "https://turk.pw/pusulabet"
+    },
+    "supportMessage": "Eğer herhangi bir sorunuz olursa, bana buradan yazabilirsin ve ben sana hemen cevap vereceğim 👇"
+  },
+  "media": {
+    "image": "assets/images/pusulabet.png"
+  },
+  "buttons": [
+    {
+      "text": "💰🤑 ELİTWİN RESMİ 🤑💰",
+      "url": "https://turk.pw/pusulabet"
+    },
+    {
+      "text": "🎁 BONUS AL 🎁",
+      "url": "https://turk.pw/pusulabet"
+    },
+    {
+      "text": "🎰 CASINO KANAL 🎰",
+      "url": "https://t.me/elitwin"
+    }
+  ]
+}
+

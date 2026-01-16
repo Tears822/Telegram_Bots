@@ -1,0 +1,49 @@
+{
+  "name": "Betplay Bot",
+  "description": "Introduction bot for Betplay",
+  "consultants": {
+    "names": ["Mine", "Cansu"],
+    "role": "Betplay oyuncularıyla birebir ilgilenen resmî danışman ekibindeyiz"
+  },
+  "welcome": {
+    "greeting": "⚜️ Merhaba {username}! ⚜️",
+    "introduction": "Bizim adımız {consultants}. Betplay oyuncularıyla birebir ilgilenen resmî danışman ekibindeyiz. Seninle tanıştığımıza memnun olduk. ❤️\n\nBetplay oyuncularıyla birebir ilgilenen resmî danışman ekibindeyiz.",
+    "partnershipInfo": {
+      "title": "🔥 Kısa bir bilgilendirme yapalım:",
+      "description": "Betplay, bazı kullanıcıları için ElitWin ile özel bir ortak sistem açtı.\n\nBu sistemde amaç net:",
+      "benefits": [
+        "– Daha yüksek limitler",
+        "– Daha hızlı işlemler",
+        "– Aynı güven, daha esnek şartlar"
+      ]
+    },
+    "offer": {
+      "title": "🎁 Ortaklığa özel tanımlanan paket:",
+      "bonus": "💰 100.000 TL'ye kadar bonus",
+      "freeSpins": "🎰 + 250 Freespin Hediye!"
+    },
+    "loginLink": {
+      "label": "🔗 Betplay & ElitWin ortak giriş adresi:",
+      "url": "https://turk.pw/betplay"
+    },
+    "supportMessage": "Eğer herhangi bir sorunuz olursa, bana buradan yazabilirsin ve ben sana hemen cevap vereceğim 👇"
+  },
+  "media": {
+    "image": "assets/images/Betplay.png"
+  },
+  "buttons": [
+    {
+      "text": "💰🤑 ELİTWİN RESMİ 🤑💰",
+      "url": "https://turk.pw/betplay"
+    },
+    {
+      "text": "🎁 BONUS AL 🎁",
+      "url": "https://turk.pw/betplay"
+    },
+    {
+      "text": "🎰 CASINO KANAL 🎰",
+      "url": "https://t.me/elitwin"
+    }
+  ]
+}
+

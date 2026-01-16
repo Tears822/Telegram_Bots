@@ -1,0 +1,49 @@
+{
+  "name": "Onwin Bot",
+  "description": "Introduction bot for Onwin",
+  "consultants": {
+    "names": ["Mine", "Cansu"],
+    "role": "Onwin oyuncularıyla birebir ilgilenen resmî danışman ekibindeyiz"
+  },
+  "welcome": {
+    "greeting": "⚜️ Merhaba {username}! ⚜️",
+    "introduction": "Bizim adımız {consultants}. Onwin oyuncularıyla birebir ilgilenen resmî danışman ekibindeyiz. Seninle tanıştığımıza memnun olduk. ❤️\n\nOnwin oyuncularıyla birebir ilgilenen resmî danışman ekibindeyiz.",
+    "partnershipInfo": {
+      "title": "🔥 Kısa bir bilgilendirme yapalım:",
+      "description": "Onwin, bazı kullanıcıları için ElitWin ile özel bir ortak sistem açtı.\n\nBu sistemde amaç net:",
+      "benefits": [
+        "– Daha yüksek limitler",
+        "– Daha hızlı işlemler",
+        "– Aynı güven, daha esnek şartlar"
+      ]
+    },
+    "offer": {
+      "title": "🎁 Ortaklığa özel tanımlanan paket:",
+      "bonus": "💰 100.000 TL'ye kadar bonus",
+      "freeSpins": "🎰 + 250 Freespin Hediye!"
+    },
+    "loginLink": {
+      "label": "🔗 Onwin & ElitWin ortak giriş adresi:",
+      "url": "https://turk.pw/onwin"
+    },
+    "supportMessage": "Eğer herhangi bir sorunuz olursa, bana buradan yazabilirsin ve ben sana hemen cevap vereceğim 👇"
+  },
+  "media": {
+    "image": "assets/images/Onwin.png"
+  },
+  "buttons": [
+    {
+      "text": "💰🤑 ELİTWİN RESMİ 🤑💰",
+      "url": "https://turk.pw/onwin"
+    },
+    {
+      "text": "🎁 BONUS AL 🎁",
+      "url": "https://turk.pw/onwin"
+    },
+    {
+      "text": "🎰 CASINO KANAL 🎰",
+      "url": "https://t.me/elitwin"
+    }
+  ]
+}
+
